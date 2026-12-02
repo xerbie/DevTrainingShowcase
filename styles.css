@@ -1,0 +1,36 @@
+body {
+    margin: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+button {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+cite {
+    font-size: 12px;
+    display: flex;
+    justify-content: right;
+}
+#typing-game {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    color: gray;
+}
+
+#typing-game span {
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+}
+#typing-game correct {
+    color: rgb(88, 215, 88);
+}
