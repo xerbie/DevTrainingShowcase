@@ -1,7 +1,11 @@
 * {
-    margin: 0;
     padding: 3em;
     box-sizing: border-box;   
+
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-left: 24px;
+    padding-right: 24px;
 }
 
 body {
@@ -15,12 +19,16 @@ header {
     
     display: flex;
     flex-direction: row;
+    align-items: end;
+    justify-content: flex-start;
+    
+    img {
+        margin: 0
+    }
 }
 
 h2 {
-    position: absolute;
-    left: 8em;
-    top: 4.75em;
+    margin: 0
 }
 
 article {
